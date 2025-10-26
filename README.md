@@ -1,0 +1,2 @@
+# Laboon
+Project for boredom
